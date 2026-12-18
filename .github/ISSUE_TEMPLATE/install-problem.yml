@@ -1,0 +1,33 @@
+name: مشكلة بالتركيب
+description: علقت بخطوة؟ خبّرنا وين وشو طلعلك.
+title: "[مشكلة] "
+labels: ["help"]
+body:
+  - type: input
+    id: revit
+    attributes:
+      label: نسخة الـ Revit
+      placeholder: "2025"
+    validations:
+      required: true
+  - type: dropdown
+    id: way
+    attributes:
+      label: أي طريقة استعملت؟
+      options: ["الطريقة 1: Claude بيركّب عني", "الطريقة 2: بإيدي"]
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: بأي خطوة وقفت؟
+      placeholder: "مثلاً: الخطوة 4، لصق الإعدادات"
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: شو طلعلك؟
+      description: انسخ رسالة الخطأ، أو حط صورة للشاشة. لا تحط أي كلمة سر أو معلومات خاصة.
+    validations:
+      required: true
