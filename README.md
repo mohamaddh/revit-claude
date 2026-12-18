@@ -1,9 +1,6 @@
 <div align="center">
 
-<img src="assets/profile.png" alt="md.ai.architecture: Mohamad Dahshan | AI for Architecture" width="320">
-
-### md.ai.architecture
-**Mohamad Dahshan | AI for Architecture**
+<a href="https://www.instagram.com/md.ai.architecture/"><img src="assets/profile.png" alt="md.ai.architecture: Mohamad Dahshan | AI for Architecture" width="320"></a>
 
 <br>
 
@@ -12,7 +9,7 @@
 <p>
   <img alt="Revit 2020-2026" src="https://img.shields.io/badge/Revit-2020--2026-2F5BEA?style=for-the-badge&labelColor=141414">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-%E2%9C%93-2F5BEA?style=for-the-badge&labelColor=141414">
-  <img alt="بالعربي" src="https://img.shields.io/badge/%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%E2%9C%93-FFD43B?style=for-the-badge&labelColor=141414">
+  <img alt="Arabic" src="https://img.shields.io/badge/Language-Arabic-FFD43B?style=for-the-badge&labelColor=141414">
 </p>
 
 </div>
@@ -48,8 +45,7 @@
 - تطبيق **Claude** وحساب (للطريقة 1 بدك اشتراك Pro أو أعلى)
 - ربع ساعة من وقتك ☕
 
-> [!NOTE]
-> عندك **Revit 2027.2** أو أحدث؟ Autodesk طلعت سيرفر MCP رسمي (تجريبي). [شرح Autodesk](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_setting_up_revit_mcp_server_html.html).
+> ℹ️ عندك **Revit 2027.2** أو أحدث؟ Autodesk طلعت سيرفر MCP رسمي (تجريبي). [شرح Autodesk](https://help.autodesk.com/cloudhelp/ENU/ADSKMCP-RevitMcp/files/ADSKMCP_RevitMcp_setting_up_revit_mcp_server_html.html).
 
 ## 📦 الملفات
 
